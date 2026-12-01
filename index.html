@@ -12,16 +12,92 @@
 @font-face{font-family:'Pricedown';src:url('https://static.browsefonts.com/p/pricedown.woff2') format('woff2');font-display:swap}
 :root{--black:#10111B;--dark:#171827;--panel:#202035;--pink:#F29AA7;--hotpink:#E96E91;--orange:#F3B27C;--purple:#756A91;--blue:#324D70;--white:#C5A8F2;--muted:#B69AE8;--cyan:#91D6D4;--heading:'Pricedown',sans-serif;--body:'Pricedown',sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{background:var(--black);color:var(--white);font-family:var(--body);overflow-x:hidden;-webkit-text-stroke:.45px #080812;text-shadow:0 1px 1px #000;letter-spacing:.35px}a{color:inherit;text-decoration:none}
-nav{position:absolute;top:0;left:0;width:100%;padding:25px 6%;display:flex;justify-content:space-between;align-items:center;z-index:10;border-bottom:1px solid #ffffff20}.logo{font-family:var(--heading);font-weight:900;font-size:27px;letter-spacing:3px}.logo span{color:var(--pink)}.nav-links{display:flex;gap:35px}.nav-links a{font-size:10px;text-transform:uppercase;letter-spacing:2px;color:var(--white);transition:.3s}.nav-links a:hover{color:var(--pink)}
+nav{position:absolute;top:0;left:0;width:100%;padding:25px 6%;display:flex;justify-content:space-between;align-items:center;z-index:10;border-bottom:1px solid #ffffff20}.logo{font-family:var(--heading);font-weight:900;font-size:27px;letter-spacing:3px}.logo span{color:var(--pink)}.nav-links{display:flex;gap:35px}.nav-links a{font-size:13px;text-transform:uppercase;letter-spacing:2px;color:var(--white);transition:.3s}.nav-links a:hover{color:var(--pink)}
 .hero{height:850px;min-height:650px;position:relative;display:flex;align-items:flex-end;overflow:hidden;background:linear-gradient(0deg,var(--black) 0%,rgba(16,17,27,.2) 55%,rgba(16,17,27,.1) 100%),linear-gradient(120deg,#F29AA7,#C982A0 35%,#756A91 65%,#324D70)}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#10111B 0%,transparent 60%),url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?q=90&w=2000") center 40%/cover;opacity:.75;z-index:0}.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,17,27,.65),transparent 100%);z-index:0}.hero-content{position:relative;z-index:2;padding:0 8% 110px;max-width:1100px}.eyebrow{color:var(--pink);font-size:11px;font-weight:800;letter-spacing:5px;text-transform:uppercase;margin-bottom:20px}.hero h1{font-family:'Pricedown',var(--heading);font-weight:400;font-size:clamp(100px,17vw,220px);line-height:.78;letter-spacing:-6px;text-transform:uppercase;-webkit-text-stroke:1px rgba(16,17,27,.28);text-shadow:0 5px 0 rgba(16,17,27,.45),0 8px 40px #0008}.hero h1 span{display:block;color:var(--pink);font-size:.45em;letter-spacing:2px;margin-top:25px}.hero-description{margin-top:35px;max-width:480px;font-size:14px;line-height:1.9;color:var(--white);text-shadow:0 1px 2px #000}.hero-meta{display:flex;gap:30px;margin-top:35px;font-size:10px;text-transform:uppercase;letter-spacing:2px;color:var(--orange);font-weight:800}
-.container{max-width:1250px;margin:auto;padding:0 35px}.section{padding-top:95px}.section-header{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid #ffffff25;padding-bottom:20px;margin-bottom:30px}.section-kicker{color:var(--pink);font-size:10px;letter-spacing:4px;font-weight:800;text-transform:uppercase;margin-bottom:8px}.section-header h2{font-family:var(--heading);font-size:50px;text-transform:uppercase;line-height:1}.section-number{color:var(--muted);font-family:var(--heading);font-size:20px;letter-spacing:2px}
-.disclaimer{margin-top:55px;padding:20px 25px;border-left:3px solid var(--pink);background:#ffffff08;display:flex;gap:20px;align-items:center;color:var(--muted);font-size:12px}.disclaimer strong{color:var(--orange);font-family:var(--heading);font-size:20px;white-space:nowrap}
-.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:var(--dark);border:1px solid #ffffff15;overflow:hidden;transition:.35s}.product:hover{transform:translateY(-8px);border-color:var(--pink);box-shadow:0 20px 45px #0005}.product-image{height:270px;overflow:hidden;background:linear-gradient(135deg,#e8c4c7,#8e829e);position:relative}.product-image img{width:100%;height:100%;object-fit:contain;transition:.5s}.product:hover img{transform:scale(1.06)}.product-index{position:absolute;top:15px;left:15px;z-index:2;background:var(--pink);color:var(--black);padding:6px 12px;font-family:var(--heading);font-weight:900;font-size:15px;letter-spacing:2px}.product-info{padding:22px}.product-category{color:var(--cyan);font-size:9px;letter-spacing:3px;font-weight:800;text-transform:uppercase}.product h3{font-family:var(--heading);font-size:30px;text-transform:uppercase;margin:10px 0 20px;line-height:1.05}.product-footer{padding-top:15px;border-top:1px solid #ffffff20;display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:1px}.price{color:var(--orange);font-family:var(--heading);font-size:18px;font-weight:800;letter-spacing:1px;white-space:nowrap}.arrow{color:var(--pink);font-size:20px}
-.wishlists{display:grid;grid-template-columns:1fr 1fr;gap:18px}.wishlist{background:linear-gradient(120deg,#25243B,#1A2335);border:1px solid #ffffff20;padding:30px;display:flex;justify-content:space-between;align-items:center;transition:.3s}.wishlist:hover{border-color:var(--cyan);transform:translateY(-4px)}.wishlist small{color:var(--pink);letter-spacing:3px;font-size:9px;font-weight:800}.wishlist h3{font-family:var(--heading);font-size:34px;text-transform:uppercase;margin:7px 0}.wishlist p{color:var(--muted);font-size:11px}
-.obsession{margin-top:90px;padding:45px;background:linear-gradient(110deg,#30273D,#24394C);border:1px solid #91D6D444;position:relative;overflow:hidden}.obsession::after{content:"NIGHT CITY";position:absolute;right:-10px;bottom:-40px;font-family:var(--heading);font-size:120px;font-weight:900;color:#ffffff08}.obsession h2{font-family:var(--heading);font-size:48px;text-transform:uppercase;margin:10px 0}.obsession p{max-width:650px;color:var(--white);font-size:13px;line-height:2;position:relative;z-index:1}
-footer{margin-top:100px;padding:30px 0;border-top:1px solid #ffffff20;display:flex;justify-content:space-between;gap:15px;color:#B7A5E8;font-size:9px;letter-spacing:2px;text-transform:uppercase}footer strong{color:var(--pink);font-family:var(--heading);font-size:17px}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#10111B 0%,transparent 60%),url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?q=90&w=2000") center 40%/cover;opacity:.75;z-index:0}.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,17,27,.65),transparent 100%);z-index:0}.hero-content{position:relative;z-index:2;padding:0 8% 110px;max-width:1100px}.eyebrow{color:var(--pink);font-size:14px;font-weight:800;letter-spacing:5px;text-transform:uppercase;margin-bottom:20px}.hero h1{font-family:'Pricedown',var(--heading);font-weight:400;font-size:clamp(100px,17vw,220px);line-height:.78;letter-spacing:-6px;text-transform:uppercase;-webkit-text-stroke:1px rgba(16,17,27,.28);text-shadow:0 5px 0 rgba(16,17,27,.45),0 8px 40px #0008}.hero h1 span{display:block;color:var(--pink);font-size:.45em;letter-spacing:2px;margin-top:25px}.hero-description{margin-top:35px;max-width:560px;font-size:18px;line-height:1.9;color:var(--white);text-shadow:0 1px 2px #000}.hero-meta{display:flex;gap:30px;margin-top:35px;font-size:13px;text-transform:uppercase;letter-spacing:2px;color:var(--orange);font-weight:800}
+.container{max-width:1250px;margin:auto;padding:0 35px}.section{padding-top:95px}.section-header{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid #ffffff25;padding-bottom:20px;margin-bottom:30px}.section-kicker{color:var(--pink);font-size:13px;letter-spacing:4px;font-weight:800;text-transform:uppercase;margin-bottom:8px}.section-header h2{font-family:var(--heading);font-size:50px;text-transform:uppercase;line-height:1}.section-number{color:var(--muted);font-family:var(--heading);font-size:20px;letter-spacing:2px}
+.disclaimer{margin-top:55px;padding:20px 25px;border-left:3px solid var(--pink);background:#ffffff08;display:flex;gap:20px;align-items:center;color:var(--muted);font-size:16px;line-height:1.6}.disclaimer strong{color:var(--orange);font-family:var(--heading);font-size:20px;white-space:nowrap}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:var(--dark);border:1px solid #ffffff15;overflow:hidden;transition:.35s}.product:hover{transform:translateY(-8px);border-color:var(--pink);box-shadow:0 20px 45px #0005}.product-image{height:270px;overflow:hidden;background:linear-gradient(135deg,#e8c4c7,#8e829e);position:relative}.product-image img{width:100%;height:100%;object-fit:contain;transition:.5s}.product:hover img{transform:scale(1.06)}.product-index{position:absolute;top:15px;left:15px;z-index:2;background:var(--pink);color:var(--black);padding:6px 12px;font-family:var(--heading);font-weight:900;font-size:15px;letter-spacing:2px}.product-info{padding:22px}.product-category{color:var(--cyan);font-size:12px;letter-spacing:3px;font-weight:800;text-transform:uppercase}.product h3{font-family:var(--heading);font-size:30px;text-transform:uppercase;margin:10px 0 20px;line-height:1.05}.product-footer{padding-top:15px;border-top:1px solid #ffffff20;display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:1px}.price{color:var(--orange);font-family:var(--heading);font-size:18px;font-weight:800;letter-spacing:1px;white-space:nowrap}.arrow{color:var(--pink);font-size:20px}
+.wishlists{display:grid;grid-template-columns:1fr 1fr;gap:18px}.wishlist{background:linear-gradient(120deg,#25243B,#1A2335);border:1px solid #ffffff20;padding:30px;display:flex;justify-content:space-between;align-items:center;transition:.3s}.wishlist:hover{border-color:var(--cyan);transform:translateY(-4px)}.wishlist small{color:var(--pink);letter-spacing:3px;font-size:12px;font-weight:800}.wishlist h3{font-family:var(--heading);font-size:34px;text-transform:uppercase;margin:7px 0}.wishlist p{color:var(--muted);font-size:14px}
+.obsession{margin-top:90px;padding:45px;background:linear-gradient(110deg,#30273D,#24394C);border:1px solid #91D6D444;position:relative;overflow:hidden}.obsession::after{content:none;display:none}.obsession h2{font-family:var(--heading);font-size:48px;text-transform:uppercase;margin:10px 0}.obsession p{max-width:650px;color:var(--white);font-size:16px;line-height:2;position:relative;z-index:1}
+footer{margin-top:100px;padding:30px 0;border-top:1px solid #ffffff20;display:flex;justify-content:space-between;gap:15px;color:#B7A5E8;font-size:12px;letter-spacing:2px;text-transform:uppercase}footer strong{color:var(--pink);font-family:var(--heading);font-size:17px}
 @media(max-width:850px){.products{grid-template-columns:repeat(2,1fr)}.hero{height:700px}}@media(max-width:550px){nav{padding:20px}.nav-links{display:none}.hero{height:680px}.hero-content{padding:0 25px 90px}.hero h1{font-size:105px;letter-spacing:-4px}.hero-meta{flex-direction:column;gap:10px}.container{padding:0 18px}.products,.wishlists{grid-template-columns:1fr}.section-header h2{font-size:38px}.disclaimer{display:block}.disclaimer strong{display:block;margin-bottom:8px}.obsession{padding:25px}footer{flex-direction:column}}
+
+/* Larger supporting text: clearly readable, but still smaller than product titles */
+.nav-links a{font-size:17px;letter-spacing:2.2px}
+.eyebrow{font-size:17px;letter-spacing:4px}
+.hero-description{font-size:21px;line-height:1.75;max-width:620px}
+.hero-meta{font-size:16px;letter-spacing:1.8px;flex-wrap:wrap}
+.section-kicker{font-size:16px;letter-spacing:3px}
+.section-number{font-size:24px}
+.disclaimer{font-size:20px;line-height:1.55}
+.disclaimer strong{font-size:23px}
+.product-category{font-size:16px;letter-spacing:2px}
+.product-footer{font-size:18px;line-height:1.35;flex-wrap:wrap;justify-content:flex-start;column-gap:14px;row-gap:8px}
+.price{font-size:22px}
+.arrow{font-size:24px}
+.wishlist small{font-size:15px;letter-spacing:2px}
+.wishlist p{font-size:18px;line-height:1.45}
+.obsession p{font-size:20px;line-height:1.75}
+footer{font-size:15px;line-height:1.5}
+@media(max-width:550px){.eyebrow{font-size:15px}.hero-description{font-size:19px}.hero-meta{font-size:15px}.disclaimer{font-size:18px}.product-footer{font-size:17px}.product-category{font-size:15px}.wishlist p{font-size:17px}.obsession p{font-size:18px}footer{font-size:14px}}
+
+
+/* Bigger typography throughout for much easier reading */
+body{font-size:20px;letter-spacing:.7px}
+.logo{font-size:36px;letter-spacing:3px}
+.nav-links{gap:28px}
+.nav-links a{font-size:21px;letter-spacing:2px}
+.eyebrow{font-size:21px;letter-spacing:4px;margin-bottom:24px}
+.hero-description{font-size:26px;line-height:1.65;max-width:700px;margin-top:38px}
+.hero-meta{font-size:20px;gap:24px;line-height:1.5}
+.container{max-width:1400px}
+.section{padding-top:110px}
+.section-header{padding-bottom:25px;margin-bottom:38px}
+.section-kicker{font-size:20px;letter-spacing:3px}
+.section-header h2{font-size:64px}
+.section-number{font-size:30px}
+.disclaimer{font-size:24px;line-height:1.5;padding:26px 30px;gap:24px}
+.disclaimer strong{font-size:29px}
+.products{gap:26px}
+.product-image{height:310px}
+.product-info{padding:28px}
+.product-index{font-size:19px;padding:8px 14px}
+.product-category{font-size:19px;letter-spacing:2px}
+.product h3{font-size:38px;line-height:1.08;margin:14px 0 24px}
+.product-footer{font-size:21px;line-height:1.4;gap:12px;padding-top:19px}
+.price{font-size:27px}
+.arrow{font-size:29px}
+.wishlists{gap:24px}
+.wishlist{padding:38px}
+.wishlist small{font-size:19px;letter-spacing:2px}
+.wishlist h3{font-size:43px;margin:10px 0}
+.wishlist p{font-size:22px;line-height:1.5}
+.obsession{margin-top:105px;padding:55px}
+.obsession h2{font-size:60px}
+.obsession p{font-size:24px;line-height:1.7;max-width:800px}
+footer{font-size:19px;line-height:1.6;padding:38px 0}
+footer strong{font-size:23px}
+@media(max-width:850px){
+ .nav-links a{font-size:18px}.hero-description{font-size:23px}
+ .section-header h2{font-size:54px}.product h3{font-size:34px}
+ .product-category{font-size:17px}.product-footer{font-size:19px}
+ .wishlist h3{font-size:38px}.wishlist p{font-size:20px}
+}
+@media(max-width:550px){
+ .logo{font-size:30px}.hero{height:720px}.hero-content{padding:0 24px 80px}
+ .eyebrow{font-size:17px;letter-spacing:3px}.hero-description{font-size:21px;line-height:1.6}
+ .hero-meta{font-size:17px;gap:10px}.section{padding-top:80px}
+ .section-kicker{font-size:17px}.section-header h2{font-size:44px}.section-number{font-size:24px}
+ .disclaimer{font-size:20px;padding:22px;line-height:1.5}.disclaimer strong{font-size:25px}
+ .product-image{height:280px}.product-info{padding:23px}.product-index{font-size:17px}
+ .product-category{font-size:16px}.product h3{font-size:32px;margin:12px 0 20px}
+ .product-footer{font-size:18px}.price{font-size:24px}.arrow{font-size:26px}
+ .wishlist{padding:28px}.wishlist small{font-size:17px}.wishlist h3{font-size:36px}.wishlist p{font-size:19px}
+ .obsession{padding:28px}.obsession h2{font-size:44px}.obsession p{font-size:20px;line-height:1.6}
+ footer{font-size:16px}footer strong{font-size:20px}
+}
+
 </style>
 </head>
 <body>
